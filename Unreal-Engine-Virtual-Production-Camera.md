@@ -12,9 +12,9 @@ Lens:
  * Focus Distance
  * Aperture (F-Stop)
  * Zoom
- * Distortion K1..K6, P1, P2
- * Lens Center X,Y
- * Fx Fy
- * Nodal Point Offset (Location, Rotation)
+ * Distortion K1..K6, P1, P2 ~ Brown-Conrady spherical distortion
+ * Lens Center X,Y ~ optical center relative to the sensor center
+ * Fx Fy ~ focal length x and y, in mm or OpenCV "focal pixels"
+ * Nodal Point Offset (Location, Rotation) ~ convergence point of light rays through a lens, offset from camera pose
 
     - Patrick Palmer
